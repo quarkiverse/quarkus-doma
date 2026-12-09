@@ -1,0 +1,38 @@
+# Labels applied automatically based on the PR's head branch name.
+# Consumed by actions/labeler (see .github/workflows/pr-labeler.yml).
+#
+# Note: actions/labeler matches head-branch with regexps, whereas the previous
+# action (TimonVS/pr-labeler-action) used globs - so `chore/*` becomes `^chore/`.
+
+chore:
+  - head-branch: ['^chore/']
+
+ci:
+  - head-branch: ['^ci/']
+
+dependencies:
+  - head-branch: ['^dependencies/']
+
+docs:
+  - head-branch: ['^docs/']
+
+feature:
+  - head-branch: ['^feature/', '^feat/']
+
+fix:
+  - head-branch: ['^fix/']
+
+perf:
+  - head-branch: ['^perf/']
+
+refactor:
+  - head-branch: ['^refactor/']
+
+security:
+  - head-branch: ['^security/']
+
+skip-changelog:
+  - head-branch: ['^release/', '^working/']
+
+test:
+  - head-branch: ['^test/']
